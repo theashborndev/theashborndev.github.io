@@ -156,3 +156,6 @@ section { padding: 56px 0; }
 
 /* readable per-colour labels in both themes */
 .bird small { color: color-mix(in srgb, var(--c) 55%, var(--ink)) !important; }
+/* dark mode: brighter green for green text (fills keep the deeper green for white text) */
+:root[data-theme="dark"] .brand span { color: #4fd37a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .brand span { color: #4fd37a; } }
