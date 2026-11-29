@@ -3,8 +3,8 @@
   --sky-1: #7cc8ff; --sky-2: #c4e8ff;
   --bg: #f3f8ff; --bg-2: #e7f1ff; --card: #ffffff; --line: #d8e5f5;
   --ink: #1d2747; --dim: #56627f;
-  --green: #3cbf5c; --green-lip: #279044; --gold: #ffc93c; --gold-ink: #4a3500;
-  --coral: #ff6b5b; --blue: #4f8df0; --violet: #7b5cf0;
+  --green: #178a3f; --green-lip: #0f6a2f; --gold: #ffc93c; --gold-ink: #4a3500;
+  --coral: #d9402f; --blue: #3577de; --violet: #7b5cf0;
   --link: #2f6fd8;
   --shadow: 0 10px 30px rgba(32, 62, 120, .14);
   --shadow-sm: 0 4px 14px rgba(32, 62, 120, .10);
@@ -18,7 +18,7 @@
   :root:not([data-theme="light"]) {
     --sky-1: #2b2470; --sky-2: #17143d;
     --bg: #131130; --bg-2: #1a173f; --card: #221e52; --line: #332d6e;
-    --ink: #eef0ff; --dim: #aab0d8; --link: #9fb7ff;
+    --ink: #eef0ff; --dim: #aab0d8; --link: #9fb7ff; --eyebrow: #ff8f80;
     --shadow: 0 10px 30px rgba(0, 0, 0, .35); --shadow-sm: 0 4px 14px rgba(0, 0, 0, .3);
     color-scheme: dark;
   }
@@ -26,7 +26,7 @@
 :root[data-theme="dark"] {
   --sky-1: #2b2470; --sky-2: #17143d;
   --bg: #131130; --bg-2: #1a173f; --card: #221e52; --line: #332d6e;
-  --ink: #eef0ff; --dim: #aab0d8; --link: #9fb7ff;
+  --ink: #eef0ff; --dim: #aab0d8; --link: #9fb7ff; --eyebrow: #ff8f80;
   --shadow: 0 10px 30px rgba(0, 0, 0, .35); --shadow-sm: 0 4px 14px rgba(0, 0, 0, .3);
   color-scheme: dark;
 }
@@ -97,7 +97,7 @@ a.play-badge:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px
 
 /* Sections */
 section { padding: 56px 0; }
-.eyebrow { font: 600 .8rem/1 var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--coral); margin-bottom: 10px; }
+.eyebrow { font: 600 .8rem/1 var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--eyebrow, var(--coral)); margin-bottom: 10px; }
 .h2 { font-size: clamp(1.7rem, 5.2vw, 2.5rem); margin-bottom: 12px; }
 .lead { color: var(--dim); font-size: 1.06rem; max-width: 62ch; }
 .center { text-align: center; }
@@ -153,3 +153,6 @@ section { padding: 56px 0; }
 .advent-widget b { display: block; font: 700 1.15rem/1.2 var(--display); }
 .advent-widget span { font-size: .9rem; opacity: .92; }
 .advent-widget .door { flex: none; width: 54px; height: 54px; border-radius: 14px; background: #fff; color: #e2324a; display: grid; place-items: center; font: 700 1.5rem var(--display); box-shadow: 0 4px 0 rgba(0,0,0,.2); }
+
+/* readable per-colour labels in both themes */
+.bird small { color: color-mix(in srgb, var(--c) 55%, var(--ink)) !important; }
