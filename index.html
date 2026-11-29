@@ -131,6 +131,17 @@
   .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s, transform .7s; }
   .reveal.in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } .soon .art img { animation: none; } html { scroll-behavior: auto; } }
+  /* 1.1 update banner */
+  .upd11 { padding: 10px 0 0; }
+  .upd11 .box { position: relative; overflow: hidden; display: grid; gap: 28px; align-items: center; padding: 32px; border-radius: 28px;
+                background: radial-gradient(700px 400px at 85% 20%, #ff6a1a55, transparent 70%), linear-gradient(135deg, #1d1440, #2a1208);
+                border: 1px solid #ff6a1a55; box-shadow: 0 20px 60px -20px #ff5a1a88; }
+  @media (min-width: 860px) { .upd11 .box { grid-template-columns: 1fr 300px; } }
+  .upd11 .tag { display: inline-block; padding: 6px 14px; border-radius: 999px; background: linear-gradient(135deg, var(--fire2), var(--fire)); color: #1a0700; font: 700 .78rem/1.2 Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+  .upd11 h2 { font-size: clamp(1.9rem, 4.5vw, 2.9rem); margin: 14px 0 10px; }
+  .upd11 ul { list-style: none; padding: 0; margin: 16px 0 22px; display: grid; gap: 8px 18px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); color: var(--text); }
+  .upd11 video { width: 100%; max-width: 300px; margin: 0 auto; display: block; aspect-ratio: 9 / 16; border-radius: 20px; border: 6px solid #0d0a14; box-shadow: 0 20px 50px #000a; background: #000; }
+  .upd11 .row { display: flex; flex-wrap: wrap; gap: 10px; }
 </style>
 </head>
 <body>
@@ -139,6 +150,7 @@
   <div class="wrap">
     <a class="brand" href="./" aria-label="Ashborn Studio home"><img src="studio/emblem-256.webp" alt="" width="38" height="38">ASHBORN</a>
     <nav class="nav" aria-label="Main">
+      <a href="#update">New</a>
       <a href="#games">Games</a>
       <a href="#studio" class="hide-sm">Studio</a>
       <a href="#news" class="hide-sm">News</a>
@@ -173,6 +185,26 @@
     </div>
   </div>
 
+  <section class="upd11" id="update"><div class="wrap"><div class="box">
+    <div>
+      <span class="tag">New · Update 1.1</span>
+      <h2><span class="metal">Arrow Bird Escape</span> <span class="fire">1.1</span>: our biggest update</h2>
+      <p class="lead">Dragons, a city, an Arcade and much more. Watch the 90-second tour, then dive into every new feature.</p>
+      <ul>
+        <li>🐉 Dragon bosses and eggs</li><li>🏰 Dragon City · 5 islands</li><li>🕹️ The Arcade · 5 mini games</li>
+        <li>🎉 Events all year round</li><li>🎁 Advent Calendar</li><li>🖼️ Profile, frames &amp; ranks</li>
+      </ul>
+      <div class="row">
+        <a class="btn btn-fire" href="arrow-bird-escape/whats-new.html">See what's new</a>
+        <a class="btn btn-ghost" href="arrow-bird-escape/events.html">Events calendar</a>
+        <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.mhssolutions.arrowbirdescape" target="_blank" rel="noopener">▶ Google Play</a>
+      </div>
+    </div>
+    <video controls playsinline preload="none" poster="arrow-bird-escape/video/update-1.1-poster.jpg" aria-label="Arrow Bird Escape 1.1 tour video">
+      <source src="arrow-bird-escape/video/update-1.1.mp4" type="video/mp4">
+    </video>
+  </div></div></section>
+
   <section id="games">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -181,7 +213,7 @@
       </div>
       <div class="games">
         <article class="game reveal">
-          <div class="art" style="background-image:url('arrow-bird-escape/img/banner.jpg')"><span class="ribbon">Dragon Update · 3 Dec</span></div>
+          <div class="art" style="background-image:url('arrow-bird-escape/img/banner.jpg');background-position:80% center"><span class="ribbon">New · Update 1.1</span></div>
           <div class="body">
             <div class="title">
               <img class="icon" src="arrow-bird-escape/img/icon.png" alt="Arrow Bird Escape icon" width="72" height="72">

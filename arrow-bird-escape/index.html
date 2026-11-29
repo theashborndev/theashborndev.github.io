@@ -170,7 +170,17 @@
   .cshot img { width: 100%; height: auto; aspect-ratio: 1230 / 540; object-fit: cover; border-radius: 18px; border: 5px solid #11131c; box-shadow: var(--shadow); }
   .cshot figcaption { margin-top: 10px; font: 600 .98rem/1.3 var(--display); text-align: center; }
   .cshot figcaption span { display: block; font: 600 .82rem/1.35 var(--body); color: var(--dim); }
+  .feature h3 a { color: inherit; text-decoration: none; }
+  .feature h3 a:hover { color: var(--link); }
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Arrow Bird Escape","operatingSystem":"Android","applicationCategory":"GameApplication",
+ "genre":"Puzzle","url":"https://theashborndev.github.io/arrow-bird-escape/","downloadUrl":"https://play.google.com/store/apps/details?id=com.mhssolutions.arrowbirdescape",
+ "image":"https://theashborndev.github.io/arrow-bird-escape/img/og-1.1.jpg","softwareVersion":"1.1",
+ "description":"A colourful logic puzzle: clear the arrows, free every bird and break the chains of 10 dragons across 1000 levels. Update 1.1 adds Dragon City, the Arcade, events all year and a new profile.",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+ "author":{"@type":"Organization","name":"Ashborn Studio","url":"https://theashborndev.github.io/"}}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -178,9 +188,9 @@
   <div class="wrap">
     <a class="brand" href="../" aria-label="Ashborn Studio home"><img src="../studio/emblem-256.webp" alt="" width="34" height="34" style="border-radius:8px">Ashborn <span class="full">Studio</span></a>
     <nav class="nav" aria-label="Main">
-      <a href="#game">Game</a>
-      <a href="dragons.html">Dragons</a>
-      <a href="#contact">Contact</a>
+      <a href="./" aria-current="page">Game</a>
+      <a href="whats-new.html">New</a>
+      <a href="help.html">Help</a>
       <button class="theme-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
       </button>
@@ -188,6 +198,7 @@
   </div>
 </header>
 
+<nav class="subnav" aria-label="Arrow Bird Escape pages"><div class="wrap"><a href="./" aria-current="page">Overview</a><a href="whats-new.html">What's new</a><a href="dragons.html">Dragons</a><a href="dragon-city.html">Dragon City</a><a href="arcade.html">Arcade</a><a href="events.html">Events</a><a href="collection.html">Collection</a><a href="help.html">Help</a></div></nav>
 <main id="main">
   <div class="hero" id="game">
     <div class="wrap hero-grid">
@@ -204,8 +215,9 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.3 13.4 12l-9.8 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m16.8 15.4-3.4-3.4 3.4-3.4 3.9 2.2c1.1.6 1.1 1.7 0 2.4l-3.9 2.2z"/><path fill="#EA4335" d="M16.8 15.4 13.4 12l-9.8 9.7c.4.2.9.2 1.4-.1l11.8-6.2z"/><path fill="#4285F4" d="M16.8 8.6 5 2.4c-.5-.3-1-.3-1.4-.1l9.8 9.7 3.4-3.4z"/></svg>
             <span><small>Get it on</small>Google Play</span>
           </a>
-          <a class="btn btn-light" href="dragons.html">🐉 Meet the dragons</a>
+          <a class="btn btn-light" href="whats-new.html">✨ What's new in 1.1</a>
         </div>
+        <a class="advent-widget" data-advent href="events.html#christmas"><div class="door" data-advent-n>1</div><div><b>Advent Calendar: a new door is open today 🎁</b><span data-advent-t></span></div></a>
         <div class="stats" aria-label="Game at a glance">
           <div class="stat"><b>1000</b><span>levels</span></div>
           <div class="stat"><b>20</b><span>islands</span></div>
@@ -215,8 +227,8 @@
       </div>
       <div class="phones" aria-hidden="true">
         <div class="phone back-l"><img src="shots11/boss.webp" alt="" width="540" height="1230"></div>
-        <div class="phone back-r"><img src="shots11/arcade.webp" alt="" width="540" height="1230"></div>
-        <div class="phone front"><img src="shots11/home.webp" alt="" width="540" height="1230" fetchpriority="high"></div>
+        <div class="phone back-r"><img src="shots11/home.webp" alt="" width="540" height="1230"></div>
+        <div class="phone front"><video autoplay muted loop playsinline poster="clips/level.jpg" style="width:100%;height:100%;object-fit:cover;border-radius:24px;display:block"><source src="clips/level.mp4" type="video/mp4"></video></div>
       </div>
     </div>
     <div class="hills" aria-hidden="true"></div>
@@ -291,19 +303,20 @@
           <video controls playsinline preload="none" poster="video/update-1.1-poster.jpg" width="720" height="1280">
             <source src="video/update-1.1.mp4" type="video/mp4">
           </video>
-          <p>Update 1.1 tour · 1 min 22 s · sound on</p>
+          <p>Update 1.1 tour · 1 min 29 s · sound on</p>
+          <a class="btn btn-green" href="whats-new.html" style="margin-top:10px;width:100%">Everything new in 1.1 →</a>
         </div>
         <div class="features">
           <div class="feature card"><div class="ic" style="background:#ffe9e5">🥚</div><h3>Dragon eggs</h3><p>Free a dragon boss to unlock its egg, then hatch it in Dragon City.</p></div>
-          <div class="feature card"><div class="ic" style="background:#fff0dc">🏰</div><h3>Dragon City</h3><p>Five islands, each split into two seasons with its own dragons. Build homes, farms and paths, feed your dragons and collect coins. Real day and night, weather and boats.</p></div>
-          <div class="feature card"><div class="ic" style="background:#efe8ff">🕹️</div><h3>The Arcade</h3><p>Memory Match, Egg Catch, Bird Rush, Sky Archer and Bird Path. Endless levels that adapt to you, with coin runs every day.</p></div>
-          <div class="feature card"><div class="ic" style="background:#fff3d6">🏆</div><h3>Weekly tournament</h3><p>A featured Arcade game every week. Beat the target for 100 coins; your first win earns the Neon frame and Champion tag.</p></div>
-          <div class="feature card"><div class="ic" style="background:#ffe3ec">🎉</div><h3>Events all year</h3><p>Christmas, New Year, Valentine's, Eid al-Fitr, Spring, Eid al-Adha, Summer and Spooky Nights. Each brings its own look, music, a 25-level challenge and prizes.</p></div>
-          <div class="feature card"><div class="ic" style="background:#ffe5e5">🎁</div><h3>Advent Calendar</h3><p>A gift door every day from 1 to 25 December. Weekend doors give double, and the 24th and 25th are extra big.</p></div>
-          <div class="feature card"><div class="ic" style="background:#e3f0ff">🖼️</div><h3>Profile, frames &amp; tags</h3><p>Bird characters with outfits, profile frames, name tags and more than 90 achievements. They are earned, never bought.</p></div>
-          <div class="feature card"><div class="ic" style="background:#f0f2f7">🥇</div><h3>Player level &amp; ranks</h3><p>Earn XP as you play and climb from Bronze to Grandmaster.</p></div>
+          <div class="feature card"><div class="ic" style="background:#fff0dc">🏰</div><h3><a href="dragon-city.html">Dragon City →</a></h3><p>Five islands, each split into two seasons with its own dragons. Build homes, farms and paths, feed your dragons and collect coins. Real day and night, weather and boats.</p></div>
+          <div class="feature card"><div class="ic" style="background:#efe8ff">🕹️</div><h3><a href="arcade.html">The Arcade →</a></h3><p>Memory Match, Egg Catch, Bird Rush, Sky Archer and Bird Path. Endless levels that adapt to you, with coin runs every day.</p></div>
+          <div class="feature card"><div class="ic" style="background:#fff3d6">🏆</div><h3><a href="arcade.html">Weekly tournament →</a></h3><p>A featured Arcade game every week. Beat the target for 100 coins; your first win earns the Neon frame and Champion tag.</p></div>
+          <div class="feature card"><div class="ic" style="background:#ffe3ec">🎉</div><h3><a href="events.html">Events all year →</a></h3><p>Christmas, New Year, Valentine's, Eid al-Fitr, Spring, Eid al-Adha, Summer and Spooky Nights. Each brings its own look, music, a 25-level challenge and prizes.</p></div>
+          <div class="feature card"><div class="ic" style="background:#ffe5e5">🎁</div><h3><a href="events.html#christmas">Advent Calendar →</a></h3><p>A gift door every day from 1 to 25 December. Weekend doors give double, and the 24th and 25th are extra big.</p></div>
+          <div class="feature card"><div class="ic" style="background:#e3f0ff">🖼️</div><h3><a href="collection.html">Profile, frames &amp; tags →</a></h3><p>Bird characters with outfits, profile frames, name tags and more than 90 achievements. They are earned, never bought.</p></div>
+          <div class="feature card"><div class="ic" style="background:#f0f2f7">🥇</div><h3><a href="collection.html">Player level &amp; ranks →</a></h3><p>Earn XP as you play and climb from Bronze to Grandmaster.</p></div>
           <div class="feature card"><div class="ic" style="background:#e5f8ea">🎡</div><h3>Lucky Spin</h3><p>One free spin every day, plus two bonus spins for a short video. Hit the jackpot for a rare profile prize.</p></div>
-          <div class="feature card"><div class="ic" style="background:#e3f6ff">☁️</div><h3>Optional cloud save</h3><p>Sign in with Google to keep your progress safe on a new phone. Playing never needs an account.</p></div>
+          <div class="feature card"><div class="ic" style="background:#e3f6ff">☁️</div><h3><a href="help.html">Optional cloud save →</a></h3><p>Sign in with Google to keep your progress safe on a new phone. Playing never needs an account.</p></div>
         </div>
       </div>
 
@@ -369,6 +382,8 @@
   <div class="wrap">
     <span>© <span data-year>2026</span> Ashborn Studio</span>
     <nav aria-label="Footer">
+      <a href="whats-new.html">What's new</a>
+      <a href="help.html">Help</a>
       <a href="dragons.html">Dragons</a>
       <a href="privacy.html">Privacy policy</a>
       <a href="mailto:theashborn.dev@gmail.com">Contact</a>
